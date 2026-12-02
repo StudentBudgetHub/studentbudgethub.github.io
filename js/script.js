@@ -65,9 +65,9 @@ function Runlogic(){
         analysis.Breakdown.forEach(item => {
             breakdownHTML += `• ${item.name} (x${Number(item.quantity.toFixed(2))}) — ₦${Number(item.cost.toFixed(2))}<br>`;
         });
-        receipt.innerHTML = breakdownHTML;
+        receiptText.innerHTML = breakdownHTML;
   }
-  resultBox.scrollIntoView({ behavior: "smooth" })
+  resultbox.scrollIntoView({ behavior: "smooth" })
 }
 
 
