@@ -59,7 +59,7 @@ function Runlogic(){
   totalText.innerText = `Total planned spending ${NGN(analysis.Totalspent)}`
 
   if (analysis.Breakdown.length === 0) {
-    receipt.innerHTML = "<em>No items Selected</em>"
+    receiptText.innerHTML = "<em>No items Selected</em>"
   } else {
      let breakdownHTML = "<strong>Cart Summary:</strong><br>";
         analysis.Breakdown.forEach(item => {
